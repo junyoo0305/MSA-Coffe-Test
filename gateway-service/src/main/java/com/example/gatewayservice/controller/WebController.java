@@ -32,6 +32,12 @@ public class WebController {
         return "changepassword";
     }
 
+    @GetMapping("/customers")
+    public String customers(Model model) {
+        model.addAttribute("message", "유저");
+        return "customers";  // 'src/main/resources/templates/customers.html' 파일을 렌더링
+    }
+
     @GetMapping("/orders")
     public String orders(Model model) {
         model.addAttribute("message", "주문 목록");

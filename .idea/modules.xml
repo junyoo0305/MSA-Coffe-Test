@@ -2,6 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/auth-service/com.example.sb3_msa3.auth-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/auth-service/com.example.sb3_msa3.auth-service.main.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/eureka-server/com.example.sb3_msa3.eureka-server.main.iml" filepath="$PROJECT_DIR$/.idea/modules/eureka-server/com.example.sb3_msa3.eureka-server.main.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/gateway-service/com.example.sb3_msa3.gateway-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/gateway-service/com.example.sb3_msa3.gateway-service.main.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/order-service/com.example.sb3_msa3.order-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/order-service/com.example.sb3_msa3.order-service.main.iml" />
@@ -12,7 +13,6 @@
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/board-service/sb3_msa3.board-service.iml" filepath="$PROJECT_DIR$/.idea/modules/board-service/sb3_msa3.board-service.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/board-service/sb3_msa3.board-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/board-service/sb3_msa3.board-service.main.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/board-service/sb3_msa3.board-service.test.iml" filepath="$PROJECT_DIR$/.idea/modules/board-service/sb3_msa3.board-service.test.iml" />
-      <module fileurl="file://$PROJECT_DIR$/.idea/modules/customer-service/sb3_msa3.customer-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/customer-service/sb3_msa3.customer-service.main.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/eureka-server/sb3_msa3.eureka-server.iml" filepath="$PROJECT_DIR$/.idea/modules/eureka-server/sb3_msa3.eureka-server.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/eureka-server/sb3_msa3.eureka-server.test.iml" filepath="$PROJECT_DIR$/.idea/modules/eureka-server/sb3_msa3.eureka-server.test.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/gateway-service/sb3_msa3.gateway-service.iml" filepath="$PROJECT_DIR$/.idea/modules/gateway-service/sb3_msa3.gateway-service.iml" />
@@ -23,6 +23,7 @@
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/product-service/sb3_msa3.product-service.iml" filepath="$PROJECT_DIR$/.idea/modules/product-service/sb3_msa3.product-service.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/product-service/sb3_msa3.product-service.test.iml" filepath="$PROJECT_DIR$/.idea/modules/product-service/sb3_msa3.product-service.test.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/stock-service/sb3_msa3.stock-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/stock-service/sb3_msa3.stock-service.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/user-service/sb3_msa3.user-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/user-service/sb3_msa3.user-service.main.iml" />
     </modules>
   </component>
 </project>
